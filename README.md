@@ -8,7 +8,7 @@ repair chain, and the AI feedback engine behind it. Written in Java with **Playw
 
 ## Who built this
 
-I'm Lucky Niemogha, and I designed and built this test suite, and the system it tests, on my own: the n8n workflows, the AI scoring and safety checks, the website at transsahara.com, and the automated tests. It was built for a TS Academy AI & Automation group capstone. The group agreed key design decisions with me and presented the finished demo.
+I built this test suite, and the system it tests, on my own: the n8n workflows, the AI scoring and safety checks, the website at transsahara.com, and the automated tests. It was built for a TS Academy AI & Automation group capstone. The group agreed key design decisions with me and presented the finished demo.
 
 ## Why this exists
 
